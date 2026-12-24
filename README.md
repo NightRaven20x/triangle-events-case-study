@@ -61,4 +61,4 @@ Both languages share the same pages and components. Each has its own typeface: M
 
 ## Contact
 
-[Essam Alarbashli on LinkedIn](https://www.linkedin.com/in/essam-alarbashli-902b47243) · [More of my work](https://github.com/NightRaven20x)
+[Essam Alarbashli on LinkedIn](https://www.linkedin.com/in/essam-alarbashli-902b47243) · [More of my work](https://github.com/EssamAlarbashli)
